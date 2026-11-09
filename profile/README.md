@@ -88,11 +88,11 @@ Free, private, all-in-one fitness tracker for iPhone.
 ## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Keeping AI Data in Bahrain: Data Protection Law, Residency, and On-Premise Models](https://www.mmintelligence.ai/blog/ai-data-residency-bahrain-pdpl-on-premise)
+- [What an AI Receptionist Actually Costs a Prattville or Wetumpka Service Business](https://www.mmintelligence.ai/blog/ai-receptionist-cost-prattville-wetumpka-service-business)
 - [Arabic Voice Agents That Actually Work: Dialects, Code-Switching, and Voices](https://www.mmintelligence.ai/blog/arabic-voice-agents-gulf-dialect-code-switching)
 - [Two Days, Idea to Pitch: Mentoring Innovation Weekend at The Eagle Institute](https://www.mmintelligence.ai/blog/aum-innovation-weekend-trustworthy-ai-agents)
 - [Five Minutes at THE EXCHANGE: What MMI Builds in Montgomery](https://www.mmintelligence.ai/blog/five-minutes-at-the-exchange-what-mmi-builds-montgomery)
-- [Why We Build Voice on ElevenLabs, and What Being a Partner Changes](https://www.mmintelligence.ai/blog/why-we-build-voice-on-elevenlabs)
-- [Teaching Seniors to Use ChatGPT on a Phone: What Worked in Montgomery](https://www.mmintelligence.ai/blog/teaching-seniors-chatgpt-phone-montgomery)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Updated weekly from [our blog](https://www.mmintelligence.ai/blog).</sub>
