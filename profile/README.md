@@ -88,11 +88,11 @@ Free, private, all-in-one fitness tracker for iPhone.
 ## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Ask Mango: Changing Your AI Receptionist by Telling Her](https://www.mmintelligence.ai/blog/ask-mango-change-ai-receptionist-by-telling-her)
+- [24 Hours, Nine Teams: Sponsoring TroyHack 2026 at Troy University](https://www.mmintelligence.ai/blog/troyhack-2026-sponsoring-troy-university-hackathon)
 - [Selling Gold on WhatsApp: An AI Assistant That Quotes Today&#39;s Price](https://www.mmintelligence.ai/blog/whatsapp-ai-jewelry-live-gold-prices)
 - [What We Learned Building AI Collections Calls for a Gulf Telecom](https://www.mmintelligence.ai/blog/ai-outbound-collections-calls-gulf-telecom-lessons)
 - [What You Can Ask AskMGM: Montgomery&#39;s Open Data in Plain English](https://www.mmintelligence.ai/blog/what-you-can-ask-askmgm-montgomery-data)
-- [Keeping AI Data in Bahrain: Data Protection Law, Residency, and On-Premise Models](https://www.mmintelligence.ai/blog/ai-data-residency-bahrain-pdpl-on-premise)
-- [What an AI Receptionist Actually Costs a Prattville or Wetumpka Service Business](https://www.mmintelligence.ai/blog/ai-receptionist-cost-prattville-wetumpka-service-business)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Updated weekly from [our blog](https://www.mmintelligence.ai/blog).</sub>
